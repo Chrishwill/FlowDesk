@@ -1,3 +1,4 @@
+
 #  FlowDesk
 
 An intelligent, multi-agent customer support platform built with **LangGraph**, **hybrid RAG retrieval**, and **multi-model routing** (Groq Llama 3 + Google Gemini). FlowDesk automatically classifies customer intent, retrieves relevant documentation, generates grounded answers with confidence scoring, and seamlessly escalates to human agents when necessary.
@@ -164,3 +165,4 @@ The CI pipeline automatically:
 4. Deploys to Cloud Run
 
 *Required GitHub Secrets:* `GCP_SA_KEY`, `PROJECT_ID`, `GEMINI_API_KEY`, `GROQ_API_KEY`, `PINECONE_API_KEY`, `PINECONE_ENV`, `DATABASE_URL`
+
